@@ -1,0 +1,82 @@
+[
+  {
+    "publicationId": "lightshift",
+    "title": "LightShift",
+    "venue": "SIGGRAPH Asia 2026 · Real-Time Live!",
+    "description": "Text-guided video relighting across people, pets, motion, and environments.",
+    "poster": "assets/images/lightshift-demo.webp",
+    "media": "assets/media/lightshift.mp4",
+    "type": "video",
+    "source": "https://shinetzh.github.io/lightshift-project-page/assets/Hightlights.mp4",
+    "project": "https://shinetzh.github.io/lightshift-project-page/",
+    "label": "Watch full highlights",
+    "points": [
+      "Text-guided relighting preserves motion, identity, and scene structure while illumination changes.",
+      "Causal diffusion rendering uses two denoising steps and cached temporal context for continuous streaming."
+    ]
+  },
+  {
+    "publicationId": "blockfusion",
+    "title": "BlockFusion",
+    "venue": "SIGGRAPH 2024",
+    "description": "From a single block to an open world: seamlessly expanding generated 3D scenes.",
+    "poster": "assets/images/blockfusion-demo.webp",
+    "media": "assets/media/blockfusion.mp4",
+    "type": "video",
+    "source": "https://yang-l1.github.io/blockfusion/img/open_world.mp4",
+    "project": "https://yang-l1.github.io/blockfusion/",
+    "label": "Watch full demo",
+    "points": [
+      "Generates 3D scenes as unit blocks and extends them through latent tri-plane extrapolation.",
+      "Supports layout-conditioned generation and seamless scene expansion."
+    ]
+  },
+  {
+    "publicationId": "bag",
+    "title": "BAG",
+    "venue": "IEEE TVCG 2026",
+    "description": "Body-aligned wearable assets retargeted to different human bodies and poses.",
+    "poster": "assets/images/bag-demo.webp",
+    "media": "assets/media/bag-retarget.mp4",
+    "type": "video",
+    "source": "https://bag-3d.github.io/retarget.mp4",
+    "project": "https://bag-3d.github.io/",
+    "label": "Watch demo",
+    "points": [
+      "Conditions 3D asset generation on a target human body's shape and pose.",
+      "Fits generated wearable assets to bodies with alignment and penetration correction."
+    ]
+  },
+  {
+    "publicationId": "pandora3d",
+    "title": "Pandora3D",
+    "venue": "Technical report 2025",
+    "description": "High-quality generated geometry and texture, viewed from every angle.",
+    "poster": "assets/images/pandora3d-demo.webp",
+    "media": "assets/media/pandora3d.mp4",
+    "type": "video",
+    "source": "https://github.com/Tencent/Tencent-XR-3DGen",
+    "project": "https://github.com/Tencent/Tencent-XR-3DGen",
+    "label": "Play 3D preview",
+    "points": [
+      "Generates 3D shape and texture from single images, multi-view images, and text prompts.",
+      "Combines geometry generation, texture synthesis, and artist-created mesh generation."
+    ]
+  },
+  {
+    "publicationId": "frankenstein",
+    "title": "Frankenstein",
+    "venue": "SIGGRAPH Asia 2024",
+    "description": "One tri-plane, multiple semantic components: generation, composition, and editing.",
+    "poster": "assets/images/frankenstein.webp",
+    "media": "lRn-HqyCrLI",
+    "type": "youtube",
+    "source": "https://www.youtube.com/watch?v=lRn-HqyCrLI",
+    "project": "https://wolfball.github.io/frankenstein/",
+    "label": "Watch video",
+    "points": [
+      "Encodes multiple semantically separated 3D shapes in one tri-plane tensor.",
+      "Enables component-level editing and semantic scene composition."
+    ]
+  }
+]

@@ -1,0 +1,102 @@
+{
+  "name": "Taizhang Shang",
+  "chineseName": "尚太章",
+  "affiliation": "ByteDance",
+  "location": "Shanghai, China",
+  "email": "taizhangshang@qq.com",
+  "scholar": "https://scholar.google.com/citations?user=rv9ymNYAAAAJ&hl=en",
+  "github": "https://github.com/shinetzh",
+  "updated": "December 2026",
+  "cvFeaturedPublications": [
+    "lightshift",
+    "pandora3d",
+    "blockfusion",
+    "rfb-esrgan"
+  ],
+  "intro": "I work on video editing at ByteDance, with a focus on real-time video relighting. Visual content generation has been the focus of my work throughout my career.",
+  "background": "I received my master's degree in Information Security from Huazhong University of Science and Technology, and my bachelor's degree in Computer Science and Technology from Chang'an University.",
+  "research": "My earlier work focused on 3D content generation at Tencent, GAN-based image generation and editing at Baidu, and perceptual image super-resolution at OPPO Research Institute. At OPPO, our team won the NTIRE 2020 Perceptual Extreme Super-Resolution Challenge at CVPR Workshops.",
+  "interests": [
+    "Video generation",
+    "Video editing",
+    "3D generation",
+    "Visual content generation",
+    "Generative models"
+  ],
+  "news": [
+    {
+      "date": "2026 / 12",
+      "text": "LightShift: Infinite Relighting via Real-time Diffusion Renderer is featured in SIGGRAPH Asia 2026 Real-Time Live!",
+      "link": "https://shinetzh.github.io/lightshift-project-page/",
+      "label": "LightShift"
+    },
+    {
+      "date": "2025 / 02",
+      "text": "Our Pandora3D technical report presents a framework for high-quality 3D shape and texture generation.",
+      "link": "https://arxiv.org/abs/2502.14247",
+      "label": "Pandora3D"
+    },
+    {
+      "date": "2024",
+      "text": "Our work on 3D generation and reconstruction appears at SIGGRAPH, SIGGRAPH Asia, ECCV, and NeurIPS.",
+      "link": "#publications",
+      "label": "Publications"
+    }
+  ],
+  "experience": [
+    {
+      "organization": "ByteDance",
+      "role": "Computer vision & generative AI",
+      "date": "Apr 2025 — Present",
+      "description": "Video generation and video editing, including real-time applications.",
+      "logo": "assets/images/companies/bytedance.webp",
+      "url": "https://www.bytedance.com/"
+    },
+    {
+      "organization": "Tencent",
+      "role": "Applied Research Engineer · XR Vision Labs",
+      "date": "Jul 2022 — Feb 2025",
+      "description": "3D content generation from single images and multiple views, including geometry generation and multi-view image synthesis.",
+      "logo": "assets/images/companies/tencent.webp",
+      "url": "https://www.tencent.com/"
+    },
+    {
+      "organization": "Baidu",
+      "role": "Senior R&D Engineer · Visual Technology",
+      "date": "Aug 2020 — Jul 2022",
+      "description": "GAN-based image generation and editing, including face restoration, age transformation, portrait stylization, face swapping, and font generation.",
+      "logo": "assets/images/companies/baidu.webp",
+      "url": "https://home.baidu.com/"
+    },
+    {
+      "organization": "OPPO Research Institute",
+      "role": "Deep Learning Algorithm Engineer",
+      "date": "Jul 2018 — Aug 2020",
+      "description": "Perceptual image super-resolution. Our team won the NTIRE 2020 Perceptual Extreme Super-Resolution Challenge at CVPR Workshops.",
+      "logo": "assets/images/companies/oppo.webp",
+      "url": "https://www.oppo.com/"
+    }
+  ],
+  "education": [
+    {
+      "organization": "Huazhong University of Science and Technology",
+      "degree": "M.S. in Information Security",
+      "date": "2015 — 2018"
+    },
+    {
+      "organization": "Chang'an University",
+      "degree": "B.S. in Computer Science and Technology",
+      "date": "2011 — 2015"
+    }
+  ],
+  "honors": [
+    {
+      "title": "NTIRE 2020 Challenge",
+      "description": "Winner, Perceptual Extreme Super-Resolution · CVPR Workshops 2020"
+    },
+    {
+      "title": "Baidu Hackathon",
+      "description": "Dark Horse Award · First place"
+    }
+  ]
+}
