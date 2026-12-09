@@ -87,15 +87,14 @@ export async function build() {
     </article>`;
   }).join('\n');
   const siteName = profile.siteName || profile.name;
-  const rootUrl = new URL('/', siteUrl).href;
   const personId = siteUrl + '#person';
   const schema = {
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'WebSite', '@id': rootUrl + '#website', url: rootUrl, name: siteName,
+      { '@type': 'WebSite', '@id': siteUrl + '#website', url: siteUrl, name: siteName,
         alternateName: [profile.name, profile.chineseName], publisher: { '@id': personId } },
       { '@type': 'ProfilePage', '@id': siteUrl + '#profile', url: siteUrl,
-        isPartOf: { '@id': rootUrl + '#website' }, mainEntity: { '@id': personId } },
+        isPartOf: { '@id': siteUrl + '#website' }, mainEntity: { '@id': personId } },
       { '@type': 'Person', '@id': personId, name: profile.name,
         alternateName: [profile.chineseName, siteName], email: profile.email,
         url: siteUrl, image: new URL(portrait, siteUrl).href,
