@@ -86,20 +86,30 @@ export async function build() {
       </div>
     </article>`;
   }).join('\n');
+  const siteName = profile.siteName || profile.name;
+  const rootUrl = new URL('/', siteUrl).href;
+  const personId = siteUrl + '#person';
   const schema = {
-    '@context': 'https://schema.org', '@type': 'Person', name: profile.name,
-    alternateName: profile.chineseName, email: profile.email,
-    url: siteUrl, image: new URL(portrait, siteUrl).href,
-    affiliation: { '@type': 'Organization', name: profile.affiliation },
-    sameAs: [profile.scholar, profile.github], knowsAbout: profile.interests,
-    alumniOf: profile.education.map(item => ({ '@type': 'CollegeOrUniversity', name: item.organization }))
+    '@context': 'https://schema.org',
+    '@graph': [
+      { '@type': 'WebSite', '@id': rootUrl + '#website', url: rootUrl, name: siteName,
+        alternateName: [profile.name, profile.chineseName], publisher: { '@id': personId } },
+      { '@type': 'ProfilePage', '@id': siteUrl + '#profile', url: siteUrl,
+        isPartOf: { '@id': rootUrl + '#website' }, mainEntity: { '@id': personId } },
+      { '@type': 'Person', '@id': personId, name: profile.name,
+        alternateName: [profile.chineseName, siteName], email: profile.email,
+        url: siteUrl, image: new URL(portrait, siteUrl).href,
+        affiliation: { '@type': 'Organization', name: profile.affiliation },
+        sameAs: [profile.scholar, profile.github], knowsAbout: profile.interests,
+        alumniOf: profile.education.map(item => ({ '@type': 'CollegeOrUniversity', name: item.organization })) }
+    ]
   };
   const variables = {
     NAME: profile.name, CHINESE_NAME: profile.chineseName, INTRO: profile.intro, BACKGROUND: profile.background,
     RESEARCH: profile.research, AFFILIATION: profile.affiliation, LOCATION: profile.location,
     EMAIL: profile.email, SCHOLAR: profile.scholar, GITHUB: profile.github,
     YEAR: new Date().getFullYear(), UPDATED: profile.updated, PORTRAIT: portrait,
-    SITE_URL: siteUrl, PROFILE_IMAGE_URL: new URL(portrait, siteUrl).href
+    SITE_URL: siteUrl, SITE_NAME: siteName, PROFILE_IMAGE_URL: new URL(portrait, siteUrl).href
   };
   for (const key in variables) variables[key] = escapeHTML(variables[key]);
   Object.assign(variables, {

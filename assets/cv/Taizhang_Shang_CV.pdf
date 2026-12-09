@@ -15,7 +15,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 3683 >>
+<< /Length 3672 >>
 stream
 BT 0.22 0.27 0.34 rg 50 788 Td /F2 25 Tf (Taizhang Shang) Tj ET
 BT 0.22 0.27 0.34 rg 50 749.25 Td /F1 10 Tf (Academic CV | December 2026) Tj ET
@@ -30,7 +30,7 @@ BT 0.22 0.27 0.34 rg 50 594.7 Td /F1 10 Tf (Video generation | Video editing | 3
 BT 0.14 0.36 0.70 rg 50 566.2 Td /F2 13 Tf (Experience) Tj ET
 BT 0.22 0.27 0.34 rg 50 539.0500000000001 Td /F2 11 Tf (ByteDance | Apr 2025 - Present) Tj ET
 BT 0.22 0.27 0.34 rg 50 522.0000000000001 Td /F1 10 Tf (Computer vision & generative AI) Tj ET
-BT 0.22 0.27 0.34 rg 50 506.5000000000001 Td /F1 9 Tf (Video generation and video editing, including real-time applications.) Tj ET
+BT 0.22 0.27 0.34 rg 50 506.5000000000001 Td /F1 9 Tf (Video editing, with a focus on real-time video relighting.) Tj ET
 BT 0.22 0.27 0.34 rg 50 482.5500000000001 Td /F2 11 Tf (Tencent | Jul 2022 - Feb 2025) Tj ET
 BT 0.22 0.27 0.34 rg 50 465.5000000000001 Td /F1 10 Tf (Applied Research Engineer | XR Vision Labs) Tj ET
 BT 0.22 0.27 0.34 rg 50 450.0000000000001 Td /F1 9 Tf (3D content generation from single images and multiple views, including geometry generation and multi-view) Tj ET
@@ -145,12 +145,12 @@ xref
 0000000224 00000 n 
 0000000326 00000 n 
 0000000462 00000 n 
-0000004197 00000 n 
-0000004333 00000 n 
-0000008177 00000 n 
-0000008314 00000 n 
+0000004186 00000 n 
+0000004322 00000 n 
+0000008166 00000 n 
+0000008303 00000 n 
 trailer
 << /Size 11 /Root 1 0 R >>
 startxref
-12197
+12186
 %%EOF

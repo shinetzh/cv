@@ -51,7 +51,7 @@
       "organization": "ByteDance",
       "role": "Computer vision & generative AI",
       "date": "Apr 2025 — Present",
-      "description": "Video generation and video editing, including real-time applications.",
+      "description": "Video editing, with a focus on real-time video relighting.",
       "logo": "assets/images/companies/bytedance.webp",
       "url": "https://www.bytedance.com/"
     },
@@ -101,5 +101,6 @@
       "title": "Baidu Hackathon",
       "description": "Dark Horse Award · First place"
     }
-  ]
+  ],
+  "siteName": "Shang Taizhang"
 }
