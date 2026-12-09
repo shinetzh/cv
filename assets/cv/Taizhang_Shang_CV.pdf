@@ -15,7 +15,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 4171 >>
+<< /Length 4323 >>
 stream
 BT 0.22 0.27 0.34 rg 50 788 Td /F2 25 Tf (Taizhang Shang) Tj ET
 BT 0.22 0.27 0.34 rg 50 749.25 Td /F1 10 Tf (Academic CV | December 2026) Tj ET
@@ -32,28 +32,29 @@ BT 0.22 0.27 0.34 rg 50 539.0500000000001 Td /F2 11 Tf (ByteDance | Apr 2025 - P
 BT 0.22 0.27 0.34 rg 50 522.0000000000001 Td /F1 10 Tf (Computer vision & generative AI) Tj ET
 BT 0.22 0.27 0.34 rg 50 506.5000000000001 Td /F1 9 Tf (Video editing, with a focus on real-time video relighting.) Tj ET
 BT 0.22 0.27 0.34 rg 50 489.5500000000001 Td /F2 8.5 Tf (Publication) Tj /F1 8.5 Tf ( : LightShift \(first author\), SIGGRAPH Asia 2026 Real-Time Live!.) Tj ET
-BT 0.22 0.27 0.34 rg 50 468.3750000000001 Td /F2 11 Tf (Tencent | Jul 2022 - Feb 2025) Tj ET
-BT 0.22 0.27 0.34 rg 50 451.3250000000001 Td /F1 10 Tf (Applied Research Engineer | XR Vision Labs) Tj ET
-BT 0.22 0.27 0.34 rg 50 435.8250000000001 Td /F1 9 Tf (3D content generation from single images and multiple views, including geometry generation and multi-view) Tj ET
-BT 0.22 0.27 0.34 rg 50 421.8750000000001 Td /F1 9 Tf (image synthesis.) Tj ET
-BT 0.22 0.27 0.34 rg 50 404.9250000000001 Td /F2 8.5 Tf (Publications) Tj /F1 8.5 Tf ( : BlockFusion \(SIGGRAPH 2024 / ACM TOG\), Pandora3D \(2025 technical report\), Frankenstein \(SIGGRAPH) Tj ET
-BT 0.22 0.27 0.34 rg 50 391.7500000000001 Td /F1 8.5 Tf (Asia 2024\), NeuSDFusion \(ECCV 2024\), and LAM3D \(NeurIPS 2024\).) Tj ET
-BT 0.22 0.27 0.34 rg 50 370.5750000000001 Td /F2 11 Tf (Baidu | Aug 2020 - Jul 2022) Tj ET
-BT 0.22 0.27 0.34 rg 50 353.5250000000001 Td /F1 10 Tf (Senior R&D Engineer | Visual Technology) Tj ET
-BT 0.22 0.27 0.34 rg 50 338.0250000000001 Td /F1 9 Tf (GAN-based image generation and editing, including face restoration, age transformation, portrait) Tj ET
-BT 0.22 0.27 0.34 rg 50 324.0750000000001 Td /F1 9 Tf (stylization, face swapping, and font generation.) Tj ET
-BT 0.22 0.27 0.34 rg 50 307.1250000000001 Td /F2 8.5 Tf (Honors) Tj /F1 8.5 Tf ( : Baidu Hackathon Dark Horse Award \(first place\) for a virtual-celebrity project; Xiaozan Award for) Tj ET
-BT 0.22 0.27 0.34 rg 50 293.9500000000001 Td /F1 8.5 Tf (face-restoration work.) Tj ET
-BT 0.22 0.27 0.34 rg 50 272.7750000000001 Td /F2 11 Tf (OPPO Research Institute | Jul 2018 - Aug 2020) Tj ET
-BT 0.22 0.27 0.34 rg 50 255.72500000000008 Td /F1 10 Tf (Deep Learning Algorithm Engineer) Tj ET
-BT 0.22 0.27 0.34 rg 50 240.22500000000008 Td /F1 9 Tf (Perceptual image super-resolution using generative models.) Tj ET
-BT 0.22 0.27 0.34 rg 50 223.2750000000001 Td /F2 8.5 Tf (Publication and honor) Tj /F1 8.5 Tf ( : RFB-ESRGAN \(first author, CVPR Workshops 2020 oral\); winner of the NTIRE 2020 Perceptual) Tj ET
-BT 0.22 0.27 0.34 rg 50 210.10000000000008 Td /F1 8.5 Tf (Extreme Super-Resolution Challenge with the OPPO-Research team.) Tj ET
-BT 0.14 0.36 0.70 rg 50 175.92500000000007 Td /F2 13 Tf (Education) Tj ET
-BT 0.22 0.27 0.34 rg 50 148.77500000000006 Td /F2 10 Tf (Huazhong University of Science and Technology | 2015 - 2018) Tj ET
-BT 0.22 0.27 0.34 rg 50 133.27500000000006 Td /F1 10 Tf (M.S. in Information Security) Tj ET
-BT 0.22 0.27 0.34 rg 50 111.77500000000006 Td /F2 10 Tf (Chang'an University | 2011 - 2015) Tj ET
-BT 0.22 0.27 0.34 rg 50 96.27500000000006 Td /F1 10 Tf (B.S. in Computer Science and Technology) Tj ET
+BT 0.22 0.27 0.34 rg 50 473.3750000000001 Td /F2 8.5 Tf (Honors) Tj /F1 8.5 Tf ( : Two Team Spotlight awards and one Individual Spotlight award.) Tj ET
+BT 0.22 0.27 0.34 rg 50 452.2000000000001 Td /F2 11 Tf (Tencent | Jul 2022 - Feb 2025) Tj ET
+BT 0.22 0.27 0.34 rg 50 435.1500000000001 Td /F1 10 Tf (Applied Research Engineer | XR Vision Labs) Tj ET
+BT 0.22 0.27 0.34 rg 50 419.6500000000001 Td /F1 9 Tf (3D content generation from single images and multiple views, including geometry generation and multi-view) Tj ET
+BT 0.22 0.27 0.34 rg 50 405.7000000000001 Td /F1 9 Tf (image synthesis.) Tj ET
+BT 0.22 0.27 0.34 rg 50 388.7500000000001 Td /F2 8.5 Tf (Publications) Tj /F1 8.5 Tf ( : BlockFusion \(SIGGRAPH 2024 / ACM TOG\), Pandora3D \(2025 technical report\), Frankenstein \(SIGGRAPH) Tj ET
+BT 0.22 0.27 0.34 rg 50 375.5750000000001 Td /F1 8.5 Tf (Asia 2024\), NeuSDFusion \(ECCV 2024\), and LAM3D \(NeurIPS 2024\).) Tj ET
+BT 0.22 0.27 0.34 rg 50 354.4000000000001 Td /F2 11 Tf (Baidu | Aug 2020 - Jul 2022) Tj ET
+BT 0.22 0.27 0.34 rg 50 337.3500000000001 Td /F1 10 Tf (Senior R&D Engineer | Visual Technology) Tj ET
+BT 0.22 0.27 0.34 rg 50 321.8500000000001 Td /F1 9 Tf (GAN-based image generation and editing, including face restoration, age transformation, portrait) Tj ET
+BT 0.22 0.27 0.34 rg 50 307.9000000000001 Td /F1 9 Tf (stylization, face swapping, and font generation.) Tj ET
+BT 0.22 0.27 0.34 rg 50 290.9500000000001 Td /F2 8.5 Tf (Honors) Tj /F1 8.5 Tf ( : Baidu Hackathon Dark Horse Award \(first place\) for a virtual-celebrity project; Xiaozan Award for) Tj ET
+BT 0.22 0.27 0.34 rg 50 277.7750000000001 Td /F1 8.5 Tf (face-restoration work.) Tj ET
+BT 0.22 0.27 0.34 rg 50 256.6000000000001 Td /F2 11 Tf (OPPO Research Institute | Jul 2018 - Aug 2020) Tj ET
+BT 0.22 0.27 0.34 rg 50 239.55000000000007 Td /F1 10 Tf (Deep Learning Algorithm Engineer) Tj ET
+BT 0.22 0.27 0.34 rg 50 224.05000000000007 Td /F1 9 Tf (Perceptual image super-resolution using generative models.) Tj ET
+BT 0.22 0.27 0.34 rg 50 207.10000000000008 Td /F2 8.5 Tf (Publication and honor) Tj /F1 8.5 Tf ( : RFB-ESRGAN \(first author, CVPR Workshops 2020 oral\); winner of the NTIRE 2020 Perceptual) Tj ET
+BT 0.22 0.27 0.34 rg 50 193.92500000000007 Td /F1 8.5 Tf (Extreme Super-Resolution Challenge with the OPPO-Research team.) Tj ET
+BT 0.14 0.36 0.70 rg 50 159.75000000000006 Td /F2 13 Tf (Education) Tj ET
+BT 0.22 0.27 0.34 rg 50 132.60000000000005 Td /F2 10 Tf (Huazhong University of Science and Technology | 2015 - 2018) Tj ET
+BT 0.22 0.27 0.34 rg 50 117.10000000000005 Td /F1 10 Tf (M.S. in Information Security) Tj ET
+BT 0.22 0.27 0.34 rg 50 95.60000000000005 Td /F2 10 Tf (Chang'an University | 2011 - 2015) Tj ET
+BT 0.22 0.27 0.34 rg 50 80.10000000000005 Td /F1 10 Tf (B.S. in Computer Science and Technology) Tj ET
 endstream
 endobj
 7 0 obj
@@ -102,7 +103,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
 endobj
 10 0 obj
-<< /Length 4289 >>
+<< /Length 3830 >>
 stream
 BT 0.22 0.27 0.34 rg 50 788 Td /F2 19 Tf (Taizhang Shang | Additional Publications) Tj ET
 BT 0.22 0.27 0.34 rg 50 740.55 Td /F2 10 Tf (BAG: Body-Aligned 3D Wearable Asset Generation) Tj ET
@@ -133,13 +134,8 @@ BT 0.14 0.36 0.70 rg 50 357.37500000000034 Td /F1 8.5 Tf (ECCV 2024) Tj ET
 BT 0.22 0.27 0.34 rg 50 332.20000000000033 Td /F2 10 Tf (NTIRE 2020 Challenge on Perceptual Extreme Super-Resolution: Methods and Results) Tj ET
 BT 0.22 0.27 0.34 rg 50 316.70000000000033 Td /F1 8 Tf (Kai Zhang, Shuhang Gu, Radu Timofte, ) Tj /F2 8 Tf (Taizhang Shang) Tj /F1 8 Tf ( , Qiuju Dai, Shengchen Zhu, Tong Yang, Yandong Guo, et al.) Tj ET
 BT 0.14 0.36 0.70 rg 50 304.30000000000035 Td /F1 8.5 Tf (CVPR Workshops 2020) Tj ET
-BT 0.14 0.36 0.70 rg 50 266.12500000000034 Td /F2 13 Tf (Honors) Tj ET
-BT 0.22 0.27 0.34 rg 50 238.97500000000034 Td /F2 10 Tf (NTIRE 2020 Challenge) Tj ET
-BT 0.22 0.27 0.34 rg 50 223.47500000000034 Td /F1 9 Tf (Winner, Perceptual Extreme Super-Resolution | CVPR Workshops 2020) Tj ET
-BT 0.22 0.27 0.34 rg 50 203.52500000000035 Td /F2 10 Tf (Baidu Hackathon) Tj ET
-BT 0.22 0.27 0.34 rg 50 188.02500000000035 Td /F1 9 Tf (Dark Horse Award | First place) Tj ET
-BT 0.22 0.27 0.34 rg 50 156.07500000000036 Td /F1 8 Tf (Work history and education: supplied CV and author updates. Publication records: Google Scholar and original research) Tj ET
-BT 0.22 0.27 0.34 rg 50 143.67500000000035 Td /F1 8 Tf (pages, checked December 2026.) Tj ET
+BT 0.22 0.27 0.34 rg 50 267.12500000000034 Td /F1 8 Tf (Work history and education: supplied CV and author updates. Publication records: Google Scholar and original research) Tj ET
+BT 0.22 0.27 0.34 rg 50 254.72500000000034 Td /F1 8 Tf (pages, checked December 2026.) Tj ET
 endstream
 endobj
 xref
@@ -151,12 +147,12 @@ xref
 0000000224 00000 n 
 0000000326 00000 n 
 0000000462 00000 n 
-0000004685 00000 n 
-0000004821 00000 n 
-0000008665 00000 n 
-0000008802 00000 n 
+0000004837 00000 n 
+0000004973 00000 n 
+0000008817 00000 n 
+0000008954 00000 n 
 trailer
 << /Size 11 /Root 1 0 R >>
 startxref
-13144
+12837
 %%EOF

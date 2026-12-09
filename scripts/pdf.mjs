@@ -125,12 +125,6 @@ export function createCV(profile, publications) {
       ], 12);
     }
   }
-  if (profile.honors.length) {
-    const height = profile.honors.reduce((total, item) => total + wrap(item.title, 10).length * 15.5 + wrap(item.description, 9).length * 13.95 + 6, 0) + 41;
-    if (cursor - height < 58) newPage();
-    heading('Honors');
-    for (const item of profile.honors) { write(item.title, 10, true); write(item.description, 9); space(6); }
-  }
   space(12);
   write('Work history and education: supplied CV and author updates. Publication records: Google Scholar and original research pages, checked December 2026.', 8);
   newPage();

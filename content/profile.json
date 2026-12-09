@@ -58,6 +58,10 @@
         {
           "label": "Publication",
           "text": "LightShift (first author), SIGGRAPH Asia 2026 Real-Time Live!."
+        },
+        {
+          "label": "Honors",
+          "text": "Two Team Spotlight awards and one Individual Spotlight award."
         }
       ]
     },
@@ -117,6 +121,10 @@
     }
   ],
   "honors": [
+    {
+      "title": "ByteDance Spotlight Awards",
+      "description": "Two Team Spotlight awards and one Individual Spotlight award."
+    },
     {
       "title": "NTIRE 2020 Challenge",
       "description": "Winner, Perceptual Extreme Super-Resolution · CVPR Workshops 2020"
