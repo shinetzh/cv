@@ -1,5 +1,6 @@
 import { readFile, writeFile, mkdir, cp, access, rm } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { createCV } from './pdf.mjs';
 
@@ -61,7 +62,10 @@ export async function build() {
   await mkdir(path.join(root, 'assets/citations'), { recursive: true });
   await mkdir(path.join(root, 'assets/cv'), { recursive: true });
   await Promise.all(publications.map(publication => writeFile(path.join(root, 'assets/citations', publication.id + '.bib'), bibtex(publication))));
-  await writeFile(path.join(root, 'assets/cv/Taizhang_Shang_CV.pdf'), createCV(profile, publications));
+  const cv = createCV(profile, publications);
+  const cvVersion = createHash('sha256').update(cv).digest('hex').slice(0, 12);
+  const cvUrl = 'assets/cv/Taizhang_Shang_CV.pdf?v=' + cvVersion;
+  await writeFile(path.join(root, 'assets/cv/Taizhang_Shang_CV.pdf'), cv);
 
   const paperHTML = publications.map(publication => {
     const e = escapeHTML;
@@ -108,7 +112,8 @@ export async function build() {
     RESEARCH: profile.research, AFFILIATION: profile.affiliation, LOCATION: profile.location,
     EMAIL: profile.email, SCHOLAR: profile.scholar, GITHUB: profile.github,
     YEAR: new Date().getFullYear(), UPDATED: profile.updated, PORTRAIT: portrait,
-    SITE_URL: siteUrl, SITE_NAME: siteName, PROFILE_IMAGE_URL: new URL(portrait, siteUrl).href
+    SITE_URL: siteUrl, SITE_NAME: siteName, PROFILE_IMAGE_URL: new URL(portrait, siteUrl).href,
+    CV_URL: cvUrl
   };
   for (const key in variables) variables[key] = escapeHTML(variables[key]);
   Object.assign(variables, {
@@ -136,7 +141,7 @@ export async function build() {
     if (value.startsWith('#')) {
       if (!htmlIds.has(value.slice(1))) throw new Error('Broken page anchor: ' + value);
     } else if (!/^(https?:|mailto:)/.test(value)) {
-      await access(path.join(root, value));
+      await access(path.join(root, value.split(/[?#]/, 1)[0]));
     }
   }
   await writeFile(path.join(root, 'index.html'), html);
