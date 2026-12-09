@@ -64,12 +64,12 @@ export function createCV(profile, publications) {
   write(profile.name, 25, true);
   write('Academic CV | ' + profile.updated, 10);
   space();
-  write(profile.affiliation + ' | ' + profile.location, 11, true);
-  write(profile.email, 10);
+  write('Affiliation: ' + profile.affiliation + ' | Location: ' + profile.location, 11, true);
+  write('Email: ' + profile.email, 10);
   const websiteUrl = new URL(profile.siteUrl || 'https://shinetzh.github.io/cv/').href;
-  writeLink('Website: ' + websiteUrl, websiteUrl);
-  write(profile.scholar, 8);
-  write(profile.github, 9);
+  writeLink('Personal Website: ' + websiteUrl, websiteUrl);
+  writeLink('Google Scholar: ' + profile.scholar, profile.scholar);
+  writeLink('GitHub: ' + profile.github, profile.github);
   heading('Research interests');
   write(profile.intro, 10);
   write(profile.interests.join(' | '), 10);

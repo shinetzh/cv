@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [5 0 R 8 0 R 10 0 R] /Count 3 >>
+<< /Type /Pages /Kids [5 0 R 10 0 R 12 0 R] /Count 3 >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
@@ -12,59 +12,65 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R /Annots [7 0 R] >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R] >>
 endobj
 6 0 obj
-<< /Length 4213 >>
+<< /Length 4517 >>
 stream
 BT 0.22 0.27 0.34 rg 50 788 Td /F2 25 Tf (Taizhang Shang) Tj ET
 BT 0.22 0.27 0.34 rg 50 749.25 Td /F1 10 Tf (Academic CV | December 2026) Tj ET
-BT 0.22 0.27 0.34 rg 50 724.75 Td /F2 11 Tf (ByteDance | Shanghai, China) Tj ET
-BT 0.22 0.27 0.34 rg 50 707.7 Td /F1 10 Tf (taizhangshang@qq.com) Tj ET
-BT 0.14 0.36 0.70 rg 50 692.2 Td /F1 9 Tf (Website: https://shinetzh.github.io/cv/) Tj ET
-BT 0.22 0.27 0.34 rg 50 678.25 Td /F1 8 Tf (https://scholar.google.com/citations?user=rv9ymNYAAAAJ&hl=en) Tj ET
-BT 0.22 0.27 0.34 rg 50 665.85 Td /F1 9 Tf (https://github.com/shinetzh) Tj ET
-BT 0.14 0.36 0.70 rg 50 638.9 Td /F2 13 Tf (Research interests) Tj ET
-BT 0.22 0.27 0.34 rg 50 611.75 Td /F1 10 Tf (I work on video editing at ByteDance, with a focus on real-time video relighting. Visual content) Tj ET
-BT 0.22 0.27 0.34 rg 50 596.25 Td /F1 10 Tf (generation has been the focus of my work throughout my career.) Tj ET
-BT 0.22 0.27 0.34 rg 50 580.75 Td /F1 10 Tf (Video generation | Video editing | 3D generation | Visual content generation | Generative models) Tj ET
-BT 0.14 0.36 0.70 rg 50 552.25 Td /F2 13 Tf (Experience) Tj ET
-BT 0.22 0.27 0.34 rg 50 525.1 Td /F2 11 Tf (ByteDance | Apr 2025 - Present) Tj ET
-BT 0.22 0.27 0.34 rg 50 508.05 Td /F1 10 Tf (Computer vision & generative AI) Tj ET
-BT 0.22 0.27 0.34 rg 50 492.55 Td /F1 9 Tf (Video editing, with a focus on real-time video relighting.) Tj ET
-BT 0.22 0.27 0.34 rg 50 475.6 Td /F2 8.5 Tf (Publication) Tj /F1 8.5 Tf ( : LightShift \(first author\), SIGGRAPH Asia 2026 Real-Time Live!.) Tj ET
-BT 0.22 0.27 0.34 rg 50 459.425 Td /F2 8.5 Tf (Honors) Tj /F1 8.5 Tf ( : Two Team Spotlight awards and one Individual Spotlight award.) Tj ET
-BT 0.22 0.27 0.34 rg 50 438.25 Td /F2 11 Tf (Tencent | Jul 2022 - Feb 2025) Tj ET
-BT 0.22 0.27 0.34 rg 50 421.2 Td /F1 10 Tf (Applied Research Engineer | XR Vision Labs) Tj ET
-BT 0.22 0.27 0.34 rg 50 405.7 Td /F1 9 Tf (3D content generation from single images and multiple views, including geometry generation and multi-view) Tj ET
-BT 0.22 0.27 0.34 rg 50 391.75 Td /F1 9 Tf (image synthesis.) Tj ET
-BT 0.22 0.27 0.34 rg 50 374.8 Td /F2 8.5 Tf (Publications) Tj /F1 8.5 Tf ( : BlockFusion \(SIGGRAPH 2024 / ACM TOG\), Pandora3D \(2025 technical report\), Frankenstein \(SIGGRAPH) Tj ET
-BT 0.22 0.27 0.34 rg 50 361.625 Td /F1 8.5 Tf (Asia 2024\), NeuSDFusion \(ECCV 2024\), and LAM3D \(NeurIPS 2024\).) Tj ET
-BT 0.22 0.27 0.34 rg 50 340.45 Td /F2 11 Tf (Baidu | Aug 2020 - Jul 2022) Tj ET
-BT 0.22 0.27 0.34 rg 50 323.4 Td /F1 10 Tf (Senior R&D Engineer | Visual Technology) Tj ET
-BT 0.22 0.27 0.34 rg 50 307.9 Td /F1 9 Tf (GAN-based image generation and editing, including face restoration, age transformation, portrait) Tj ET
-BT 0.22 0.27 0.34 rg 50 293.95 Td /F1 9 Tf (stylization, face swapping, and font generation.) Tj ET
-BT 0.22 0.27 0.34 rg 50 277 Td /F2 8.5 Tf (Honors) Tj /F1 8.5 Tf ( : Baidu Hackathon Dark Horse Award \(first place\) for a virtual-celebrity project; Xiaozan Award for) Tj ET
-BT 0.22 0.27 0.34 rg 50 263.825 Td /F1 8.5 Tf (face-restoration work.) Tj ET
-BT 0.22 0.27 0.34 rg 50 242.64999999999998 Td /F2 11 Tf (OPPO Research Institute | Jul 2018 - Aug 2020) Tj ET
-BT 0.22 0.27 0.34 rg 50 225.59999999999997 Td /F1 10 Tf (Deep Learning Algorithm Engineer) Tj ET
-BT 0.22 0.27 0.34 rg 50 210.09999999999997 Td /F1 9 Tf (Perceptual image super-resolution using generative models.) Tj ET
-BT 0.22 0.27 0.34 rg 50 193.14999999999998 Td /F2 8.5 Tf (Publication and honor) Tj /F1 8.5 Tf ( : RFB-ESRGAN \(first author, CVPR Workshops 2020 oral\); winner of the NTIRE 2020 Perceptual) Tj ET
-BT 0.22 0.27 0.34 rg 50 179.97499999999997 Td /F1 8.5 Tf (Extreme Super-Resolution Challenge with the OPPO-Research team.) Tj ET
-BT 0.14 0.36 0.70 rg 50 145.79999999999995 Td /F2 13 Tf (Education) Tj ET
-BT 0.22 0.27 0.34 rg 50 118.64999999999995 Td /F2 10 Tf (Huazhong University of Science and Technology | 2015 - 2018) Tj ET
-BT 0.22 0.27 0.34 rg 50 103.14999999999995 Td /F1 10 Tf (M.S. in Information Security) Tj ET
-BT 0.22 0.27 0.34 rg 50 81.64999999999995 Td /F2 10 Tf (Chang'an University | 2011 - 2015) Tj ET
-BT 0.22 0.27 0.34 rg 50 66.14999999999995 Td /F1 10 Tf (B.S. in Computer Science and Technology) Tj ET
+BT 0.22 0.27 0.34 rg 50 724.75 Td /F2 11 Tf (Affiliation: ByteDance | Location: Shanghai, China) Tj ET
+BT 0.22 0.27 0.34 rg 50 707.7 Td /F1 10 Tf (Email: taizhangshang@qq.com) Tj ET
+BT 0.14 0.36 0.70 rg 50 692.2 Td /F1 9 Tf (Personal Website: https://shinetzh.github.io/cv/) Tj ET
+BT 0.14 0.36 0.70 rg 50 678.25 Td /F1 9 Tf (Google Scholar: https://scholar.google.com/citations?user=rv9ymNYAAAAJ&hl=en) Tj ET
+BT 0.14 0.36 0.70 rg 50 664.3 Td /F1 9 Tf (GitHub: https://github.com/shinetzh) Tj ET
+BT 0.14 0.36 0.70 rg 50 637.3499999999999 Td /F2 13 Tf (Research interests) Tj ET
+BT 0.22 0.27 0.34 rg 50 610.1999999999999 Td /F1 10 Tf (I work on video editing at ByteDance, with a focus on real-time video relighting. Visual content) Tj ET
+BT 0.22 0.27 0.34 rg 50 594.6999999999999 Td /F1 10 Tf (generation has been the focus of my work throughout my career.) Tj ET
+BT 0.22 0.27 0.34 rg 50 579.1999999999999 Td /F1 10 Tf (Video generation | Video editing | 3D generation | Visual content generation | Generative models) Tj ET
+BT 0.14 0.36 0.70 rg 50 550.6999999999999 Td /F2 13 Tf (Experience) Tj ET
+BT 0.22 0.27 0.34 rg 50 523.55 Td /F2 11 Tf (ByteDance | Apr 2025 - Present) Tj ET
+BT 0.22 0.27 0.34 rg 50 506.49999999999994 Td /F1 10 Tf (Computer vision & generative AI) Tj ET
+BT 0.22 0.27 0.34 rg 50 490.99999999999994 Td /F1 9 Tf (Video editing, with a focus on real-time video relighting.) Tj ET
+BT 0.22 0.27 0.34 rg 50 474.04999999999995 Td /F2 8.5 Tf (Publication) Tj /F1 8.5 Tf ( : LightShift \(first author\), SIGGRAPH Asia 2026 Real-Time Live!.) Tj ET
+BT 0.22 0.27 0.34 rg 50 457.87499999999994 Td /F2 8.5 Tf (Honors) Tj /F1 8.5 Tf ( : Two Team Spotlight awards and one Individual Spotlight award.) Tj ET
+BT 0.22 0.27 0.34 rg 50 436.69999999999993 Td /F2 11 Tf (Tencent | Jul 2022 - Feb 2025) Tj ET
+BT 0.22 0.27 0.34 rg 50 419.6499999999999 Td /F1 10 Tf (Applied Research Engineer | XR Vision Labs) Tj ET
+BT 0.22 0.27 0.34 rg 50 404.1499999999999 Td /F1 9 Tf (3D content generation from single images and multiple views, including geometry generation and multi-view) Tj ET
+BT 0.22 0.27 0.34 rg 50 390.19999999999993 Td /F1 9 Tf (image synthesis.) Tj ET
+BT 0.22 0.27 0.34 rg 50 373.24999999999994 Td /F2 8.5 Tf (Publications) Tj /F1 8.5 Tf ( : BlockFusion \(SIGGRAPH 2024 / ACM TOG\), Pandora3D \(2025 technical report\), Frankenstein \(SIGGRAPH) Tj ET
+BT 0.22 0.27 0.34 rg 50 360.07499999999993 Td /F1 8.5 Tf (Asia 2024\), NeuSDFusion \(ECCV 2024\), and LAM3D \(NeurIPS 2024\).) Tj ET
+BT 0.22 0.27 0.34 rg 50 338.8999999999999 Td /F2 11 Tf (Baidu | Aug 2020 - Jul 2022) Tj ET
+BT 0.22 0.27 0.34 rg 50 321.8499999999999 Td /F1 10 Tf (Senior R&D Engineer | Visual Technology) Tj ET
+BT 0.22 0.27 0.34 rg 50 306.3499999999999 Td /F1 9 Tf (GAN-based image generation and editing, including face restoration, age transformation, portrait) Tj ET
+BT 0.22 0.27 0.34 rg 50 292.3999999999999 Td /F1 9 Tf (stylization, face swapping, and font generation.) Tj ET
+BT 0.22 0.27 0.34 rg 50 275.44999999999993 Td /F2 8.5 Tf (Honors) Tj /F1 8.5 Tf ( : Baidu Hackathon Dark Horse Award \(first place\) for a virtual-celebrity project; Xiaozan Award for) Tj ET
+BT 0.22 0.27 0.34 rg 50 262.2749999999999 Td /F1 8.5 Tf (face-restoration work.) Tj ET
+BT 0.22 0.27 0.34 rg 50 241.0999999999999 Td /F2 11 Tf (OPPO Research Institute | Jul 2018 - Aug 2020) Tj ET
+BT 0.22 0.27 0.34 rg 50 224.0499999999999 Td /F1 10 Tf (Deep Learning Algorithm Engineer) Tj ET
+BT 0.22 0.27 0.34 rg 50 208.5499999999999 Td /F1 9 Tf (Perceptual image super-resolution using generative models.) Tj ET
+BT 0.22 0.27 0.34 rg 50 191.5999999999999 Td /F2 8.5 Tf (Publication and honor) Tj /F1 8.5 Tf ( : RFB-ESRGAN \(first author, CVPR Workshops 2020 oral\); winner of the NTIRE 2020 Perceptual) Tj ET
+BT 0.22 0.27 0.34 rg 50 178.4249999999999 Td /F1 8.5 Tf (Extreme Super-Resolution Challenge with the OPPO-Research team.) Tj ET
+BT 0.14 0.36 0.70 rg 50 144.2499999999999 Td /F2 13 Tf (Education) Tj ET
+BT 0.22 0.27 0.34 rg 50 117.09999999999988 Td /F2 10 Tf (Huazhong University of Science and Technology | 2015 - 2018) Tj ET
+BT 0.22 0.27 0.34 rg 50 101.59999999999988 Td /F1 10 Tf (M.S. in Information Security) Tj ET
+BT 0.22 0.27 0.34 rg 50 80.09999999999988 Td /F2 10 Tf (Chang'an University | 2011 - 2015) Tj ET
+BT 0.22 0.27 0.34 rg 50 64.59999999999988 Td /F1 10 Tf (B.S. in Computer Science and Technology) Tj ET
 endstream
 endobj
 7 0 obj
 << /Type /Annot /Subtype /Link /Rect [50 689.2 540 703.2] /Border [0 0 0] /A << /S /URI /URI (https://shinetzh.github.io/cv/) >> >>
 endobj
 8 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+<< /Type /Annot /Subtype /Link /Rect [50 675.25 540 689.25] /Border [0 0 0] /A << /S /URI /URI (https://scholar.google.com/citations?user=rv9ymNYAAAAJ&hl=en) >> >>
 endobj
 9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [50 661.3 540 675.3] /Border [0 0 0] /A << /S /URI /URI (https://github.com/shinetzh) >> >>
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
 << /Length 3792 >>
 stream
 BT 0.22 0.27 0.34 rg 50 788 Td /F2 19 Tf (Taizhang Shang | Selected Publications) Tj ET
@@ -103,10 +109,10 @@ BT 0.22 0.27 0.34 rg 50 258.95000000000016 Td /F1 8 Tf (Paper: https://arxiv.org
 BT 0.22 0.27 0.34 rg 50 246.55000000000015 Td /F1 8 Tf (Code: https://github.com/shinetzh/RFB-ESRGAN) Tj ET
 endstream
 endobj
-10 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
 endobj
-11 0 obj
+13 0 obj
 << /Length 3830 >>
 stream
 BT 0.22 0.27 0.34 rg 50 788 Td /F2 19 Tf (Taizhang Shang | Additional Publications) Tj ET
@@ -143,21 +149,23 @@ BT 0.22 0.27 0.34 rg 50 254.72500000000034 Td /F1 8 Tf (pages, checked December 
 endstream
 endobj
 xref
-0 12
+0 14
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000128 00000 n 
-0000000225 00000 n 
-0000000327 00000 n 
-0000000479 00000 n 
-0000004744 00000 n 
-0000004891 00000 n 
-0000005027 00000 n 
-0000008871 00000 n 
-0000009009 00000 n 
+0000000129 00000 n 
+0000000226 00000 n 
+0000000328 00000 n 
+0000000492 00000 n 
+0000005061 00000 n 
+0000005208 00000 n 
+0000005387 00000 n 
+0000005531 00000 n 
+0000005669 00000 n 
+0000009514 00000 n 
+0000009652 00000 n 
 trailer
-<< /Size 12 /Root 1 0 R >>
+<< /Size 14 /Root 1 0 R >>
 startxref
-12892
+13535
 %%EOF
