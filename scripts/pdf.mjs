@@ -3,13 +3,15 @@
 export function createCV(profile, publications) {
   const pages = [];
   let lines = [];
+  let pageLinks = [];
   let cursor = 788;
   const clean = text => text.replace(/[—–]/g, '-').replace(/·/g, '|').replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/[^\x20-\x7e]/g, '');
   const escape = text => text.replace(/\\/g, '\\\\').replace(/\(/g, '\\(').replace(/\)/g, '\\)');
   const escapePattern = text => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   function newPage() {
-    if (lines.length) pages.push(lines.join('\n'));
+    if (lines.length) pages.push({ stream: lines.join('\n'), links: pageLinks });
     lines = [];
+    pageLinks = [];
     cursor = 788;
   }
   function wrap(text, size, emphasis = '') {
@@ -41,6 +43,14 @@ export function createCV(profile, publications) {
     }
   }
   function space(amount = 9) { cursor -= amount; }
+  function writeLink(text, url, size = 9) {
+    for (const row of wrap(text, size)) {
+      if (cursor < 58) newPage();
+      const baseline = cursor;
+      write(row, size, false, '0.14 0.36 0.70');
+      pageLinks.push({ url, rect: [50, baseline - 3, 540, baseline + size + 2] });
+    }
+  }
   function heading(text) { space(13); write(text, 13, true, '0.14 0.36 0.70'); space(7); }
   function writeBlock(entries, spacing = 12) {
     const height = entries.reduce((total, entry) => total + wrap(entry.text, entry.size, entry.emphasis).length * entry.size * 1.55 + (entry.gap || 0), 0) + spacing;
@@ -56,6 +66,8 @@ export function createCV(profile, publications) {
   space();
   write(profile.affiliation + ' | ' + profile.location, 11, true);
   write(profile.email, 10);
+  const websiteUrl = new URL(profile.siteUrl || 'https://shinetzh.github.io/cv/').href;
+  writeLink('Website: ' + websiteUrl, websiteUrl);
   write(profile.scholar, 8);
   write(profile.github, 9);
   heading('Research interests');
@@ -131,12 +143,17 @@ export function createCV(profile, publications) {
 
   const objects = [null, '<< /Type /Catalog /Pages 2 0 R >>', '', '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>', '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>'];
   const pageIds = [];
-  for (const stream of pages) {
+  for (const { stream, links } of pages) {
     const pageId = objects.length;
     const streamId = pageId + 1;
+    const annotationIds = links.map((_, index) => streamId + 1 + index);
+    const annotations = annotationIds.length ? ` /Annots [${annotationIds.map(id => `${id} 0 R`).join(' ')}]` : '';
     pageIds.push(pageId);
-    objects.push(`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents ${streamId} 0 R >>`);
+    objects.push(`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents ${streamId} 0 R${annotations} >>`);
     objects.push(`<< /Length ${Buffer.byteLength(stream)} >>\nstream\n${stream}\nendstream`);
+    for (const link of links) {
+      objects.push(`<< /Type /Annot /Subtype /Link /Rect [${link.rect.join(' ')}] /Border [0 0 0] /A << /S /URI /URI (${escape(link.url)}) >> >>`);
+    }
   }
   objects[2] = `<< /Type /Pages /Kids [${pageIds.map(id => `${id} 0 R`).join(' ')}] /Count ${pages.length} >>`;
   let document = '%PDF-1.4\n';
