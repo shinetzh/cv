@@ -106,7 +106,6 @@ export function createCV(profile, publications) {
       featuredIds.add(publication.id);
     }
   }
-  const additional = publications.filter(publication => !featuredIds.has(publication.id));
   const authors = publication => publication.authors.map((name, index) => name + (publication.equalContribution && index < 8 ? '*' : '')).join(', ');
   write(profile.name + ' | Selected Publications', 19, true);
   space(7);
@@ -124,18 +123,6 @@ export function createCV(profile, publications) {
       entries.push({ text: link.label + ': ' + link.url, size: 8 });
     }
     writeBlock(entries, 14);
-  }
-  if (additional.length) {
-    newPage();
-    write(profile.name + ' | Additional Publications', 19, true);
-    space(18);
-    for (const publication of additional) {
-      writeBlock([
-        { text: publication.title, size: 10, bold: true },
-        { text: authors(publication), size: 8, emphasis: profile.name },
-        { text: publication.venue, size: 8.5, color: '0.14 0.36 0.70' }
-      ], 12);
-    }
   }
   newPage();
 

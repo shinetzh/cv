@@ -52,3 +52,5 @@
 - YouTube 是否能播放取决于访问网络；四个本地预览不依赖 YouTube。
 
 - ByteDance Spot Bonus：两次团队 Spot Bonus、一次个人 Spot Bonus，按用户补充记录；未推测获奖时间或绑定具体项目。
+
+- ByteDance 部门为 MMLab，按用户补充更新。

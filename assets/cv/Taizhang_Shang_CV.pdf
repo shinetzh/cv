@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [5 0 R 10 0 R 12 0 R] /Count 3 >>
+<< /Type /Pages /Kids [5 0 R 10 0 R] /Count 2 >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
@@ -15,7 +15,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R] >>
 endobj
 6 0 obj
-<< /Length 4508 >>
+<< /Length 4516 >>
 stream
 BT 0.22 0.27 0.34 rg 50 788 Td /F2 25 Tf (Taizhang Shang) Tj ET
 BT 0.22 0.27 0.34 rg 50 749.25 Td /F1 10 Tf (Academic CV | December 2026) Tj ET
@@ -30,7 +30,7 @@ BT 0.22 0.27 0.34 rg 50 594.6999999999999 Td /F1 10 Tf (generation has been the 
 BT 0.22 0.27 0.34 rg 50 579.1999999999999 Td /F1 10 Tf (Video generation | Video editing | 3D generation | Visual content generation | Generative models) Tj ET
 BT 0.14 0.36 0.70 rg 50 550.6999999999999 Td /F2 13 Tf (Experience) Tj ET
 BT 0.22 0.27 0.34 rg 50 523.55 Td /F2 11 Tf (ByteDance | Apr 2025 - Present) Tj ET
-BT 0.22 0.27 0.34 rg 50 506.49999999999994 Td /F1 10 Tf (Computer vision & generative AI) Tj ET
+BT 0.22 0.27 0.34 rg 50 506.49999999999994 Td /F1 10 Tf (Computer vision & generative AI | MMLab) Tj ET
 BT 0.22 0.27 0.34 rg 50 490.99999999999994 Td /F1 9 Tf (Video editing, with a focus on real-time video relighting.) Tj ET
 BT 0.22 0.27 0.34 rg 50 474.04999999999995 Td /F2 8.5 Tf (Publication) Tj /F1 8.5 Tf ( : LightShift \(first author\), SIGGRAPH Asia 2026 Real-Time Live!.) Tj ET
 BT 0.22 0.27 0.34 rg 50 457.87499999999994 Td /F2 8.5 Tf (Honors) Tj /F1 8.5 Tf ( : Two Team Spot Bonuses and one Individual Spot Bonus.) Tj ET
@@ -109,61 +109,22 @@ BT 0.22 0.27 0.34 rg 50 258.95000000000016 Td /F1 8 Tf (Paper: https://arxiv.org
 BT 0.22 0.27 0.34 rg 50 246.55000000000015 Td /F1 8 Tf (Code: https://github.com/shinetzh/RFB-ESRGAN) Tj ET
 endstream
 endobj
-12 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
-endobj
-13 0 obj
-<< /Length 3556 >>
-stream
-BT 0.22 0.27 0.34 rg 50 788 Td /F2 19 Tf (Taizhang Shang | Additional Publications) Tj ET
-BT 0.22 0.27 0.34 rg 50 740.55 Td /F2 10 Tf (BAG: Body-Aligned 3D Wearable Asset Generation) Tj ET
-BT 0.22 0.27 0.34 rg 50 725.05 Td /F1 8 Tf (Zhongjin Luo, Yang Li, Mingrui Zhang, Senbo Wang, Han Yan, Xibin Song, ) Tj /F2 8 Tf (Taizhang Shang) Tj /F1 8 Tf ( , Wei Mao, Hongdong Li, Xiaoguang) Tj ET
-BT 0.22 0.27 0.34 rg 50 712.65 Td /F1 8 Tf (Han, Pan Ji) Tj ET
-BT 0.14 0.36 0.70 rg 50 700.25 Td /F1 8.5 Tf (IEEE TVCG 2026) Tj ET
-BT 0.22 0.27 0.34 rg 50 675.075 Td /F2 10 Tf (MARS: Mesh AutoRegressive Model for 3D Shape Detailization) Tj ET
-BT 0.22 0.27 0.34 rg 50 659.575 Td /F1 8 Tf (Jingnan Gao, Weizhe Liu, Weixuan Sun, Senbo Wang, Xibin Song, ) Tj /F2 8 Tf (Taizhang Shang) Tj /F1 8 Tf ( , Shenzhou Chen, Hongdong Li, Xiaokang) Tj ET
-BT 0.22 0.27 0.34 rg 50 647.1750000000001 Td /F1 8 Tf (Yang, Yichao Yan, Pan Ji) Tj ET
-BT 0.14 0.36 0.70 rg 50 634.7750000000001 Td /F1 8.5 Tf (CVMJ, 2026) Tj ET
-BT 0.22 0.27 0.34 rg 50 609.6000000000001 Td /F2 10 Tf (CDI3D: Cross-Guided Dense-View Interpolation for 3D Reconstruction) Tj ET
-BT 0.22 0.27 0.34 rg 50 594.1000000000001 Td /F1 8 Tf (Zhiyuan Wu, Xibin Song, Senbo Wang, Weizhe Liu, Jiayu Yang, Ziang Cheng, Shenzhou Chen, ) Tj /F2 8 Tf (Taizhang Shang) Tj /F1 8 Tf ( , Weixuan Sun,) Tj ET
-BT 0.22 0.27 0.34 rg 50 581.7000000000002 Td /F1 8 Tf (Shan Luo, Pan Ji) Tj ET
-BT 0.14 0.36 0.70 rg 50 569.3000000000002 Td /F1 8.5 Tf (arXiv | 2025) Tj ET
-BT 0.22 0.27 0.34 rg 50 544.1250000000002 Td /F2 10 Tf (LAM3D: Large Image-Point-Cloud Alignment Model for 3D Reconstruction from Single Image) Tj ET
-BT 0.22 0.27 0.34 rg 50 528.6250000000002 Td /F1 8 Tf (Ruikai Cui, Xibin Song, Weixuan Sun, Senbo Wang, Weizhe Liu, Shenzhou Chen, ) Tj /F2 8 Tf (Taizhang Shang) Tj /F1 8 Tf ( , Yang Li, Nick Barnes,) Tj ET
-BT 0.22 0.27 0.34 rg 50 516.2250000000003 Td /F1 8 Tf (Hongdong Li, Pan Ji) Tj ET
-BT 0.14 0.36 0.70 rg 50 503.8250000000003 Td /F1 8.5 Tf (NeurIPS 2024) Tj ET
-BT 0.22 0.27 0.34 rg 50 478.65000000000026 Td /F2 10 Tf (Frankenstein: Generating Semantic-Compositional 3D Scenes in One Tri-Plane) Tj ET
-BT 0.22 0.27 0.34 rg 50 463.15000000000026 Td /F1 8 Tf (Han Yan, Yang Li, Zhennan Wu, Shenzhou Chen, Weixuan Sun, ) Tj /F2 8 Tf (Taizhang Shang) Tj /F1 8 Tf ( , Weizhe Liu, Tian Chen, Xiaqiang Dai, Chao Ma,) Tj ET
-BT 0.22 0.27 0.34 rg 50 450.7500000000003 Td /F1 8 Tf (Hongdong Li, Pan Ji) Tj ET
-BT 0.14 0.36 0.70 rg 50 438.3500000000003 Td /F1 8.5 Tf (SIGGRAPH Asia 2024) Tj ET
-BT 0.22 0.27 0.34 rg 50 413.1750000000003 Td /F2 10 Tf (NeuSDFusion: A Spatial-Aware Generative Model for 3D Shape Completion, Reconstruction, and) Tj ET
-BT 0.22 0.27 0.34 rg 50 397.6750000000003 Td /F2 10 Tf (Generation) Tj ET
-BT 0.22 0.27 0.34 rg 50 382.1750000000003 Td /F1 8 Tf (Ruikai Cui, Weizhe Liu, Weixuan Sun, Senbo Wang, ) Tj /F2 8 Tf (Taizhang Shang) Tj /F1 8 Tf ( , Yang Li, Xibin Song, Han Yan, Zhennan Wu, Shenzhou) Tj ET
-BT 0.22 0.27 0.34 rg 50 369.7750000000003 Td /F1 8 Tf (Chen, Hongdong Li, Pan Ji) Tj ET
-BT 0.14 0.36 0.70 rg 50 357.37500000000034 Td /F1 8.5 Tf (ECCV 2024) Tj ET
-BT 0.22 0.27 0.34 rg 50 332.20000000000033 Td /F2 10 Tf (NTIRE 2020 Challenge on Perceptual Extreme Super-Resolution: Methods and Results) Tj ET
-BT 0.22 0.27 0.34 rg 50 316.70000000000033 Td /F1 8 Tf (Kai Zhang, Shuhang Gu, Radu Timofte, ) Tj /F2 8 Tf (Taizhang Shang) Tj /F1 8 Tf ( , Qiuju Dai, Shengchen Zhu, Tong Yang, Yandong Guo, et al.) Tj ET
-BT 0.14 0.36 0.70 rg 50 304.30000000000035 Td /F1 8.5 Tf (CVPR Workshops 2020) Tj ET
-endstream
-endobj
 xref
-0 14
+0 12
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000129 00000 n 
-0000000226 00000 n 
-0000000328 00000 n 
-0000000492 00000 n 
-0000005052 00000 n 
-0000005199 00000 n 
-0000005378 00000 n 
-0000005522 00000 n 
-0000005660 00000 n 
-0000009505 00000 n 
-0000009643 00000 n 
+0000000122 00000 n 
+0000000219 00000 n 
+0000000321 00000 n 
+0000000485 00000 n 
+0000005053 00000 n 
+0000005200 00000 n 
+0000005379 00000 n 
+0000005523 00000 n 
+0000005661 00000 n 
 trailer
-<< /Size 14 /Root 1 0 R >>
+<< /Size 12 /Root 1 0 R >>
 startxref
-13252
+9506
 %%EOF
