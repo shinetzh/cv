@@ -33,6 +33,11 @@ export async function build() {
   if (site.protocol !== 'https:' || site.search || site.hash) throw new Error('siteUrl must be an HTTPS website URL without a query or fragment');
   if (!site.pathname.endsWith('/')) site.pathname += '/';
   const siteUrl = site.href;
+  const verificationFile = profile.googleSiteVerificationFile;
+  if (verificationFile) {
+    if (!/^google[a-f0-9]+\.html$/.test(verificationFile)) throw new Error('Invalid Google verification filename');
+    await access(path.join(root, verificationFile));
+  }
   const ids = new Set();
   for (const publication of publications) {
     if (!/^[a-z0-9-]+$/.test(publication.id) || ids.has(publication.id)) throw new Error('Invalid or duplicate publication ID: ' + publication.id);
@@ -130,7 +135,7 @@ export async function build() {
   const dist = path.join(root, 'dist');
   await rm(dist, { recursive: true, force: true });
   await mkdir(dist, { recursive: true });
-  for (const item of ['index.html', 'sitemap.xml', 'styles.css', 'app.js', 'assets', '.nojekyll']) {
+  for (const item of ['index.html', 'sitemap.xml', 'styles.css', 'app.js', 'assets', '.nojekyll', ...(verificationFile ? [verificationFile] : [])]) {
     await cp(path.join(root, item), path.join(dist, item), { recursive: true });
   }
   return { publications: publications.length, highlights: highlights.length, dist };
