@@ -137,8 +137,6 @@ export function createCV(profile, publications) {
       ], 12);
     }
   }
-  space(12);
-  write('Work history and education: supplied CV and author updates. Publication records: Google Scholar and original research pages, checked December 2026.', 8);
   newPage();
 
   const objects = [null, '<< /Type /Catalog /Pages 2 0 R >>', '', '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>', '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>'];
