@@ -62,7 +62,7 @@ export function createCV(profile, publications) {
     space(spacing);
   }
   write(profile.name, 25, true);
-  write('Academic CV | ' + profile.updated, 10);
+  write('Curriculum Vitae | ' + profile.updated, 10);
   space();
   write('Affiliation: ' + profile.affiliation + ' | Location: ' + profile.location, 11, true);
   write('Email: ' + profile.email, 10);
