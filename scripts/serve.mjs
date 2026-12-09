@@ -11,7 +11,7 @@ const port = Number(argument('--port', '4173'));
 const host = argument('--host', '127.0.0.1');
 if (!preview) await build();
 const directory = path.join(root, 'dist');
-const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png', '.mp4': 'video/mp4', '.woff2': 'font/woff2', '.pdf': 'application/pdf', '.bib': 'text/plain; charset=utf-8' };
+const types = { '.html': 'text/html; charset=utf-8', '.xml': 'application/xml; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png', '.mp4': 'video/mp4', '.woff2': 'font/woff2', '.pdf': 'application/pdf', '.bib': 'text/plain; charset=utf-8' };
 let rebuild;
 
 const server = http.createServer(async (request, response) => {

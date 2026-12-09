@@ -29,6 +29,10 @@ export async function build() {
   const [profile, publications, highlights, template] = await Promise.all([
     json('profile'), json('publications'), json('highlights'), readFile(path.join(root, 'templates/index.html'), 'utf8')
   ]);
+  const site = new URL(profile.siteUrl || 'https://shinetzh.github.io/cv/');
+  if (site.protocol !== 'https:' || site.search || site.hash) throw new Error('siteUrl must be an HTTPS website URL without a query or fragment');
+  if (!site.pathname.endsWith('/')) site.pathname += '/';
+  const siteUrl = site.href;
   const ids = new Set();
   for (const publication of publications) {
     if (!/^[a-z0-9-]+$/.test(publication.id) || ids.has(publication.id)) throw new Error('Invalid or duplicate publication ID: ' + publication.id);
@@ -80,6 +84,7 @@ export async function build() {
   const schema = {
     '@context': 'https://schema.org', '@type': 'Person', name: profile.name,
     alternateName: profile.chineseName, email: profile.email,
+    url: siteUrl, image: new URL(portrait, siteUrl).href,
     affiliation: { '@type': 'Organization', name: profile.affiliation },
     sameAs: [profile.scholar, profile.github], knowsAbout: profile.interests,
     alumniOf: profile.education.map(item => ({ '@type': 'CollegeOrUniversity', name: item.organization }))
@@ -88,11 +93,13 @@ export async function build() {
     NAME: profile.name, CHINESE_NAME: profile.chineseName, INTRO: profile.intro, BACKGROUND: profile.background,
     RESEARCH: profile.research, AFFILIATION: profile.affiliation, LOCATION: profile.location,
     EMAIL: profile.email, SCHOLAR: profile.scholar, GITHUB: profile.github,
-    YEAR: new Date().getFullYear(), UPDATED: profile.updated, PORTRAIT: portrait
+    YEAR: new Date().getFullYear(), UPDATED: profile.updated, PORTRAIT: portrait,
+    SITE_URL: siteUrl, PROFILE_IMAGE_URL: new URL(portrait, siteUrl).href
   };
   for (const key in variables) variables[key] = escapeHTML(variables[key]);
   Object.assign(variables, {
     SCHEMA: JSON.stringify(schema).replaceAll('<', '\\u003c'),
+    GOOGLE_VERIFICATION: profile.googleSiteVerification ? `  <meta name="google-site-verification" content="${escapeHTML(profile.googleSiteVerification)}">` : '',
     INTERESTS: profile.interests.map(interest => `<span class="interest">${escapeHTML(interest)}</span>`).join(''),
     NEWS: profile.news.map(item => `<li class="news-item"><time>${escapeHTML(item.date)}</time>: ${escapeHTML(item.text)} <a href="${escapeHTML(item.link)}" ${item.link.startsWith('#') ? '' : external}>${escapeHTML(item.label)}</a></li>`).join('\n'),
     PUBLICATIONS: paperHTML,
@@ -118,10 +125,12 @@ export async function build() {
     }
   }
   await writeFile(path.join(root, 'index.html'), html);
+  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>${escapeHTML(siteUrl)}</loc></url>\n</urlset>\n`;
+  await writeFile(path.join(root, 'sitemap.xml'), sitemap);
   const dist = path.join(root, 'dist');
   await rm(dist, { recursive: true, force: true });
   await mkdir(dist, { recursive: true });
-  for (const item of ['index.html', 'styles.css', 'app.js', 'assets', '.nojekyll']) {
+  for (const item of ['index.html', 'sitemap.xml', 'styles.css', 'app.js', 'assets', '.nojekyll']) {
     await cp(path.join(root, item), path.join(dist, item), { recursive: true });
   }
   return { publications: publications.length, highlights: highlights.length, dist };
