@@ -61,7 +61,7 @@
         },
         {
           "label": "Honors",
-          "text": "Two Team Spotlight awards and one Individual Spotlight award."
+          "text": "Two Team Spot Bonuses and one Individual Spot Bonus."
         }
       ]
     },
@@ -122,8 +122,8 @@
   ],
   "honors": [
     {
-      "title": "ByteDance Spotlight Awards",
-      "description": "Two Team Spotlight awards and one Individual Spotlight award."
+      "title": "ByteDance Spot Bonus",
+      "description": "Two Team Spot Bonuses and one Individual Spot Bonus."
     },
     {
       "title": "NTIRE 2020 Challenge",

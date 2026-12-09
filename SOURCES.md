@@ -51,4 +51,4 @@
 - 个人介绍和经历按用户补充统一为视觉内容生成的工作主线：ByteDance 当前聚焦视频生成和编辑，腾讯时期聚焦 3D 生成，百度时期聚焦 GAN 生成，OPPO 时期从事超分辨率并获得 CVPR Workshops NTIRE 2020 冠军。
 - YouTube 是否能播放取决于访问网络；四个本地预览不依赖 YouTube。
 
-- ByteDance Spotlight：两次团队 Spotlight、一次个人 Spotlight，按用户补充记录；未推测获奖时间或绑定具体项目。
+- ByteDance Spot Bonus：两次团队 Spot Bonus、一次个人 Spot Bonus，按用户补充记录；未推测获奖时间或绑定具体项目。
