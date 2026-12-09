@@ -63,10 +63,15 @@ export function createCV(profile, publications) {
   write(profile.interests.join(' | '), 10);
   heading('Experience');
   for (const item of profile.experience) {
-    write(`${item.organization} | ${item.date}`, 11, true);
-    write(item.role, 10);
-    write(item.description, 9);
-    space(10);
+    const entries = [
+      { text: `${item.organization} | ${item.date}`, size: 11, bold: true },
+      { text: item.role, size: 10 },
+      { text: item.description, size: 9 },
+      ...(item.outcomes || []).map(outcome => ({
+        text: `${outcome.label}: ${outcome.text}`, size: 8.5, emphasis: outcome.label, gap: 3
+      }))
+    ];
+    writeBlock(entries, 8);
   }
   heading('Education');
   for (const item of profile.education) {
@@ -74,8 +79,6 @@ export function createCV(profile, publications) {
     write(item.degree, 10);
     space(6);
   }
-  heading('Honors');
-  for (const item of profile.honors) { write(item.title, 10, true); write(item.description, 9); space(6); }
   newPage();
   const priority = profile.cvFeaturedPublications || ['lightshift', 'pandora3d', 'blockfusion', 'rfb-esrgan'];
   const byId = new Map(publications.map(publication => [publication.id, publication]));
@@ -121,6 +124,12 @@ export function createCV(profile, publications) {
         { text: publication.venue, size: 8.5, color: '0.14 0.36 0.70' }
       ], 12);
     }
+  }
+  if (profile.honors.length) {
+    const height = profile.honors.reduce((total, item) => total + wrap(item.title, 10).length * 15.5 + wrap(item.description, 9).length * 13.95 + 6, 0) + 41;
+    if (cursor - height < 58) newPage();
+    heading('Honors');
+    for (const item of profile.honors) { write(item.title, 10, true); write(item.description, 9); space(6); }
   }
   space(12);
   write('Work history and education: supplied CV and author updates. Publication records: Google Scholar and original research pages, checked December 2026.', 8);

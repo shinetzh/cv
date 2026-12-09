@@ -44,6 +44,7 @@
 
 - 腾讯结束时间为 2025 年 2 月，ByteDance 入职时间为 2025 年 4 月，按用户补充更新。ByteDance 的具体职位尚未提供。
 - 2024 年简历中的 CVPR Workshops Oral、NTIRE 冠军和百度奖项按原记录整理。
+- 各工作阶段的产出说明：字节的 LightShift、腾讯时期的 BlockFusion / Pandora3D / Frankenstein / NeuSDFusion / LAM3D，按论文与任职时间对应；百度黑马奖对应虚拟明星项目、小赞奖对应人脸清晰度增强工作，来源为用户提供的 2024 年简历。Xiaozan 为“小赞”的音译。
 - 不展示实时引用次数，不把 Scholar 的某次快照当作持续更新的数据。
 - 不添加未经核验的速度 / benchmark 数字。
 - 网页邮箱仅在点击个人介绍中的 Email 后展开，点击地址复制，不打开邮件客户端，不设置页头或页尾联系按钮。公开版 CV 保留邮箱。

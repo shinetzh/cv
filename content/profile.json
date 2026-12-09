@@ -53,7 +53,13 @@
       "date": "Apr 2025 — Present",
       "description": "Video editing, with a focus on real-time video relighting.",
       "logo": "assets/images/companies/bytedance.webp",
-      "url": "https://www.bytedance.com/"
+      "url": "https://www.bytedance.com/",
+      "outcomes": [
+        {
+          "label": "Publication",
+          "text": "LightShift (first author), SIGGRAPH Asia 2026 Real-Time Live!."
+        }
+      ]
     },
     {
       "organization": "Tencent",
@@ -61,7 +67,13 @@
       "date": "Jul 2022 — Feb 2025",
       "description": "3D content generation from single images and multiple views, including geometry generation and multi-view image synthesis.",
       "logo": "assets/images/companies/tencent.webp",
-      "url": "https://www.tencent.com/"
+      "url": "https://www.tencent.com/",
+      "outcomes": [
+        {
+          "label": "Publications",
+          "text": "BlockFusion (SIGGRAPH 2024 / ACM TOG), Pandora3D (2025 technical report), Frankenstein (SIGGRAPH Asia 2024), NeuSDFusion (ECCV 2024), and LAM3D (NeurIPS 2024)."
+        }
+      ]
     },
     {
       "organization": "Baidu",
@@ -69,15 +81,27 @@
       "date": "Aug 2020 — Jul 2022",
       "description": "GAN-based image generation and editing, including face restoration, age transformation, portrait stylization, face swapping, and font generation.",
       "logo": "assets/images/companies/baidu.webp",
-      "url": "https://home.baidu.com/"
+      "url": "https://home.baidu.com/",
+      "outcomes": [
+        {
+          "label": "Honors",
+          "text": "Baidu Hackathon Dark Horse Award (first place) for a virtual-celebrity project; Xiaozan Award for face-restoration work."
+        }
+      ]
     },
     {
       "organization": "OPPO Research Institute",
       "role": "Deep Learning Algorithm Engineer",
       "date": "Jul 2018 — Aug 2020",
-      "description": "Perceptual image super-resolution. Our team won the NTIRE 2020 Perceptual Extreme Super-Resolution Challenge at CVPR Workshops.",
+      "description": "Perceptual image super-resolution using generative models.",
       "logo": "assets/images/companies/oppo.webp",
-      "url": "https://www.oppo.com/"
+      "url": "https://www.oppo.com/",
+      "outcomes": [
+        {
+          "label": "Publication and honor",
+          "text": "RFB-ESRGAN (first author, CVPR Workshops 2020 oral); winner of the NTIRE 2020 Perceptual Extreme Super-Resolution Challenge with the OPPO-Research team."
+        }
+      ]
     }
   ],
   "education": [
